@@ -7,13 +7,13 @@ repos:
 
   bitbake:
     url: https://git.openembedded.org/bitbake
-    commit: acfe02fa38b5da9e6a36c6cedcf91d4fcbefbfbd
+    commit: 6e260eb6ab1631607ea414d9ff8ede1155faa5d9
     layers:
       .: excluded
 
   openembedded-core:
     url: https://git.openembedded.org/openembedded-core
-    commit: 39d4d267906f8e18d44e1ba5da84acc4a5a85b61
+    commit: 16a03ed6c2db2fa1d7edac4f288a74958a00eb9f
     layers:
       meta:
 
